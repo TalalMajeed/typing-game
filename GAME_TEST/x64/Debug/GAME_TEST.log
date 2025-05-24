@@ -1,0 +1,402 @@
+﻿  main.cpp
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(36,59): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(37,50): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(38,47): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(39,36): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(45,53): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(45,40): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(46,54): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(46,40): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(47,54): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(47,40): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(48,54): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(48,40): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(49,50): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(98,45): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(99,45): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(100,51): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(101,70): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(101,56): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(102,71): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(102,57): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(103,65): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(103,47): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(104,70): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(104,56): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(105,74): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(105,60): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(106,50): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(107,50): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(127,48): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(131,66): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(152,29): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(226,46): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(228,60): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(228,48): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(229,41): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(231,55): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(231,41): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(232,62): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(232,46): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(262,26): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(270,89): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(271,73): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(272,68): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(302,40): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(302,40): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(302,40): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(302,40): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(302,40): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(302,31): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(302,31): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(302,31): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(302,31): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(302,31): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(303,38): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(303,38): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(303,38): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(303,38): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(303,38): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(303,29): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(303,29): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(303,29): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(303,29): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(303,29): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(314,40): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(314,40): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(314,40): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(314,40): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(314,40): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(314,31): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(314,31): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(314,31): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(314,31): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(314,31): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(315,38): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(315,38): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(315,38): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(315,38): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(315,38): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(315,29): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(315,29): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(315,29): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(315,29): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(315,29): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(348,27): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(353,12): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(360,96): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(360,92): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(397,40): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(397,40): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(397,40): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(397,40): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(397,40): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(397,31): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(397,31): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(397,31): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(397,31): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(397,31): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(398,38): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(398,38): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(398,38): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(398,38): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(398,38): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(398,29): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(398,29): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(398,29): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(398,29): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(398,29): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(409,40): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(409,40): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(409,40): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(409,40): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(409,40): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(409,31): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(409,31): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(409,31): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(409,31): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(409,31): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(410,38): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(410,38): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(410,38): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(410,38): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(410,38): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(410,29): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(410,29): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(410,29): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(410,29): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(410,29): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(443,34): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(448,12): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(457,47): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(458,84): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(459,69): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(460,55): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(461,70): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(497,40): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(497,40): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(497,40): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(497,40): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(497,40): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(497,31): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(497,31): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(497,31): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(497,31): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(497,31): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(498,38): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(498,38): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(498,38): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(498,38): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(498,38): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(498,29): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(498,29): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(498,29): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(498,29): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(498,29): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(509,40): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(509,40): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(509,40): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(509,40): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(509,40): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(509,31): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(509,31): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(509,31): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(509,31): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(509,31): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(510,38): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(510,38): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(510,38): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(510,38): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(510,38): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(510,29): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(510,29): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(510,29): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(510,29): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(510,29): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(687,20): warning C4305: '+=': truncation from 'double' to 'float'
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(688,47): warning C4244: 'argument': conversion from 'double' to 'T', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(688,47): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(688,47): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(688,47): warning C4244:             T=float
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(688,47): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(827,28): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(873,33): warning C4267: '=': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(904,40): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(904,40): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(904,40): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(904,40): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(904,40): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(904,31): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(904,31): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(904,31): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(904,31): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(904,31): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(905,38): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(905,38): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(905,38): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(905,38): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(905,38): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(905,29): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(905,29): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(905,29): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(905,29): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(905,29): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(906,39): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(906,39): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(906,39): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(906,39): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(906,39): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(906,30): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(906,30): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(906,30): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(906,30): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(906,30): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(907,39): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(907,39): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(907,39): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(907,39): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(907,39): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(907,30): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(907,30): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(907,30): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(907,30): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(907,30): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(940,29): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1006,40): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1006,40): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1006,40): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1006,40): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1006,40): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1006,31): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1006,31): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1006,31): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1006,31): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1006,31): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1007,38): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1007,38): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1007,38): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1007,38): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1007,38): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1007,29): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1007,29): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1007,29): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1007,29): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1007,29): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1008,39): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1008,39): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1008,39): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1008,39): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1008,39): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1008,30): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1008,30): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1008,30): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1008,30): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1008,30): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1009,39): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1009,39): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1009,39): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1009,39): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1009,39): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1009,30): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1009,30): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1009,30): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1009,30): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1009,30): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1048,32): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1143,37): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1143,37): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1143,37): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1143,37): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1143,37): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1143,28): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1143,28): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1143,28): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1143,28): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1143,28): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1144,37): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1144,37): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1144,37): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1144,37): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1144,37): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1144,28): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1144,28): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1144,28): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1144,28): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1144,28): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1145,37): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1145,37): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1145,37): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1145,37): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1145,37): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1145,28): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1145,28): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1145,28): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1145,28): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1145,28): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1146,37): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1146,37): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1146,37): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1146,37): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1146,37): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1146,28): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1146,28): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1146,28): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1146,28): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1146,28): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1147,38): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1147,38): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1147,38): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1147,38): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1147,38): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1147,29): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1147,29): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1147,29): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1147,29): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1147,29): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1148,38): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1148,38): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1148,38): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1148,38): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1148,38): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1148,29): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1148,29): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1148,29): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1148,29): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1148,29): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1149,37): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1149,37): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1149,37): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1149,37): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1149,37): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1149,28): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1149,28): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1149,28): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1149,28): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1149,28): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1150,38): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1150,38): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1150,38): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1150,38): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1150,38): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1150,29): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1150,29): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1150,29): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1150,29): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1150,29): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1151,38): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1151,38): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1151,38): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1151,38): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1151,38): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1151,29): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1151,29): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1151,29): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1151,29): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1151,29): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1189,44): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1189,44): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1189,44): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1189,44): warning C4244:             T=float
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1189,44): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1191,43): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1199,22): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1200,37): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1213,54): warning C4244: 'argument': conversion from 'double' to 'T', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1213,54): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1213,54): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1213,54): warning C4244:             T=float
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1213,54): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1243,22): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1292,36): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1292,36): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1292,36): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1292,36): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1292,36): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1292,27): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1292,27): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1292,27): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1292,27): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1292,27): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1293,36): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1293,36): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1293,36): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1293,36): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1293,36): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1293,27): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1293,27): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1293,27): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1293,27): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1293,27): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1294,36): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1294,36): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1294,36): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1294,36): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1294,36): warning C4244:         ]
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1294,27): warning C4244: 'argument': conversion from 'T' to 'float', possible loss of data
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1294,27): warning C4244:         with
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1294,27): warning C4244:         [
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1294,27): warning C4244:             T=int
+C:\Users\mtala\Desktop\GAME_TEST\GAME_TEST\main.cpp(1294,27): warning C4244:         ]
+  GAME_TEST.vcxproj -> C:\Users\mtala\Desktop\GAME_TEST\x64\Debug\GAME_TEST.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.
