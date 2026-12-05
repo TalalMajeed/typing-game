@@ -5,6 +5,8 @@ towards a row of planes; type the word on a bomb to destroy it before it hits it
 plane. Each lost plane costs a life. The game tracks score, words per minute and
 accuracy per user profile.
 
+![A level in progress: five planes on the left, bombs carrying words flying towards them](docs/screenshot.png)
+
 ## Requirements
 
 - A C++17 compiler (MSVC 2022, Clang or GCC)
