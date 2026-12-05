@@ -1,0 +1,9 @@
+build/
+.vs/
+.vscode/
+*.exe
+*.o
+*.obj
+
+# Player profiles, written by the game
+assets/users.txt
